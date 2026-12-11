@@ -27,5 +27,11 @@ var path=location.pathname.replace(/\/+$/,'').split('/').pop()||'link';
 var src=/^[a-z0-9_-]{1,20}$/i.test(path)?path:'link';
 var url='https://play.google.com/store/apps/details?id=com.goofycam.app&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=goofy_link');
 document.getElementById('go').href=url;
-if(/Android/i.test(navigator.userAgent))setTimeout(function(){location.replace(url)},500);
+// count the visit in Goofy Cam's analytics (no cookies, no personal data), then send Android users to Play
+var android=/Android/i.test(navigator.userAgent);
+try{var ev={api_key:'phc_Dm9fwAmjN2af3DxAdvZVfonUN7bXRvDWjkvbej9ReUD9',event:'gc_link_visit',distinct_id:'v_'+Math.random().toString(36).slice(2),
+ properties:{src:src,android:android,ref:(document.referrer||'direct').split('/')[2]||'direct',$process_person_profile:false}};
+ navigator.sendBeacon('https://us.i.posthog.com/i/v0/e/',new Blob([JSON.stringify(ev)],{type:'text/plain'}));}catch(e){}
+document.getElementById('go').onclick=function(){try{ev.event='gc_link_click';navigator.sendBeacon('https://us.i.posthog.com/i/v0/e/',new Blob([JSON.stringify(ev)],{type:'text/plain'}))}catch(e){}};
+if(android)setTimeout(function(){location.replace(url)},600);
 </script></body></html>
