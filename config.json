@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-13-v1",
+    "version": "2026-12-13-v2",
     "useDefaults": false,
     "adMin": 15,
     "adsForDay": 3,
@@ -53,5 +53,6 @@
     "remTo": 21,
     "remMax": 4,
     "remQuit": 3,
-    "remActiveDays": 3
+    "remActiveDays": 3,
+    "dealPopupEvery": 1
 }
