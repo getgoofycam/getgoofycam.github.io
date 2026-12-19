@@ -1,0 +1,1537 @@
+{
+ "v": "c1-2026-12-19",
+ "lang": "en-IN",
+ "note": "Goofy Cam copy packs. Only Keep lines from the copy sheet. Edit the sheet, then ask Claude to push copy.",
+ "fest": {
+  "christmas": [
+   "12-20",
+   "12-27"
+  ],
+  "newyear": [
+   "12-30",
+   "01-02"
+  ],
+  "sankranti": [
+   "01-12",
+   "01-16"
+  ],
+  "republic": [
+   "01-24",
+   "01-27"
+  ],
+  "holi": [
+   "2027-03-20",
+   "2027-03-24"
+  ]
+ },
+ "packs": {
+  "gif.creature": [
+   {
+    "id": "gif_creature_6d63cb",
+    "t": "Me when Wi-Fi drops 👽"
+   },
+   {
+    "id": "gif_creature_e84d67",
+    "t": "Zero thoughts, pure ears"
+   },
+   {
+    "id": "gif_creature_848a43",
+    "t": "Vampire, but scared of Mom"
+   },
+   {
+    "id": "gif_creature_51a172",
+    "t": "Puppy eyes for one more roti"
+   },
+   {
+    "id": "gif_creature_c8b546",
+    "t": "Alien wants the Wi-Fi password"
+   },
+   {
+    "id": "gif_creature_3556e4",
+    "t": "No chai, robot won't boot"
+   },
+   {
+    "id": "gif_creature_9616d2",
+    "t": "Bhoot bhi darr gaya"
+   },
+   {
+    "id": "gif_creature_b51af1",
+    "t": "Full moon, empty fridge"
+   },
+   {
+    "id": "gif_creature_6963d8",
+    "t": "Puppy face, homework pending"
+   },
+   {
+    "id": "gif_creature_ac67ff",
+    "t": "Ghar ka asli pet: main"
+   },
+   {
+    "id": "gif_creature_98ea10",
+    "t": "Error 404: chai not found"
+   },
+   {
+    "id": "gif_creature_482c5e",
+    "t": "No garlic, Mom already added"
+   }
+  ],
+  "gif.dress": [
+   {
+    "id": "gif_dress_bce521",
+    "t": "Sir, your crown slipped 👑"
+   },
+   {
+    "id": "gif_dress_a4a4a3",
+    "t": "Moustache = instant wisdom"
+   },
+   {
+    "id": "gif_dress_985dff",
+    "t": "Chashma lagao, hero bano"
+   },
+   {
+    "id": "gif_dress_619961",
+    "t": "Shadi ready in 2 seconds"
+   },
+   {
+    "id": "gif_dress_858f65",
+    "t": "Rishta wale aa gaye kya?"
+   },
+   {
+    "id": "gif_dress_585f4b",
+    "t": "Crown on. Dishes still mine"
+   },
+   {
+    "id": "gif_dress_f39781",
+    "t": "Papa's moustache, my attitude"
+   },
+   {
+    "id": "gif_dress_14f371",
+    "t": "Every shaadi's DJ uncle"
+   },
+   {
+    "id": "gif_dress_a26601",
+    "t": "Specs on. Ab main serious hu"
+   },
+   {
+    "id": "gif_dress_c6d09c",
+    "t": "Boss till Mom says wash cup"
+   },
+   {
+    "id": "gif_dress_8f43a2",
+    "t": "Chashma on, marks still same"
+   }
+  ],
+  "gif.makeup": [
+   {
+    "id": "gif_makeup_795458",
+    "t": "Ready for sabzi market 💄"
+   },
+   {
+    "id": "gif_makeup_e5e326",
+    "t": "Red carpet? Living room"
+   },
+   {
+    "id": "gif_makeup_d12617",
+    "t": "Too fancy for chai ☕"
+   },
+   {
+    "id": "gif_makeup_c6b1e0",
+    "t": "Natural look, no filter"
+   },
+   {
+    "id": "gif_makeup_f31800",
+    "t": "Ready. Function kab hai?"
+   },
+   {
+    "id": "gif_makeup_bdea18",
+    "t": "Glam for a 2-minute video call"
+   },
+   {
+    "id": "gif_makeup_afc831",
+    "t": "Makeup: 10. Plans: zero"
+   },
+   {
+    "id": "gif_makeup_024841",
+    "t": "Dressed up to take out trash"
+   },
+   {
+    "id": "gif_makeup_19ed02",
+    "t": "Lipstick on, chappal still on"
+   },
+   {
+    "id": "gif_makeup_1ab0a6",
+    "t": "Mausi: kitni pyaari!"
+   },
+   {
+    "id": "gif_makeup_017f09",
+    "t": "All this for one selfie"
+   },
+   {
+    "id": "gif_makeup_4b9495",
+    "t": "Full glam to water the tulsi"
+   }
+  ],
+  "gif.trippy": [
+   {
+    "id": "gif_trippy_4e907a",
+    "t": "Brain buffering... pls wait"
+   },
+   {
+    "id": "gif_trippy_dbb250",
+    "t": "Dimag ghoom gaya yaar"
+   },
+   {
+    "id": "gif_trippy_2d5cf3",
+    "t": "Me after 3 cups of chai"
+   },
+   {
+    "id": "gif_trippy_f5bf27",
+    "t": "Gravity left the chat"
+   },
+   {
+    "id": "gif_trippy_0fa15d",
+    "t": "Me after a 3-hour shaadi lunch"
+   },
+   {
+    "id": "gif_trippy_2af1e8",
+    "t": "Staring at the fan at 2 am"
+   },
+   {
+    "id": "gif_trippy_64ca98",
+    "t": "Me in the auto on bad roads"
+   },
+   {
+    "id": "gif_trippy_48b23d",
+    "t": "Brain on Monday, 9 am"
+   },
+   {
+    "id": "gif_trippy_3526d4",
+    "t": "Exam ke ek din pehle"
+   },
+   {
+    "id": "gif_trippy_21c11b",
+    "t": "Dimaag ki speed: 2G"
+   },
+   {
+    "id": "gif_trippy_d5fbfc",
+    "t": "Face after 4 speed breakers"
+   },
+   {
+    "id": "gif_trippy_5c7475",
+    "t": "Auto uncle found every pothole"
+   }
+  ],
+  "meme.shocked": [
+   {
+    "id": "meme_shocked_dc98ec",
+    "t": "Mom: come here once / My brain: panic mode"
+   },
+   {
+    "id": "meme_shocked_ad4845",
+    "t": "Guests arrived early / Ghar saaf karo jaldi"
+   },
+   {
+    "id": "meme_shocked_b0d1bc",
+    "t": "Phone at 1% / Charger kahan hai yaar"
+   },
+   {
+    "id": "meme_shocked_4b15df",
+    "t": "Breaking news / Last samosa is gone"
+   },
+   {
+    "id": "meme_shocked_e7bb1c",
+    "t": "Nobody: / Me seeing a lizard"
+   },
+   {
+    "id": "meme_shocked_961ef4",
+    "t": "Mom found the hidden chocolate / Wasn't me, it was the cat"
+   },
+   {
+    "id": "meme_shocked_075888",
+    "t": "Bijli ka bill aaya / Sab AC band karo"
+   },
+   {
+    "id": "meme_shocked_ad22ac",
+    "t": "Opened the cookie tin / Found sewing kit. Again."
+   },
+   {
+    "id": "meme_shocked_4d904a",
+    "t": "Relative: beta, marks? / Me: network issue"
+   },
+   {
+    "id": "meme_shocked_908ed8",
+    "t": "Auto wale: 200 lagenge / Me: walking is healthy"
+   },
+   {
+    "id": "meme_shocked_a9785e",
+    "t": "Restaurant bill arrived / Looking at Dad's face"
+   },
+   {
+    "id": "meme_shocked_8fee36",
+    "t": "Mom checked my phone / Time to pack bags"
+   },
+   {
+    "id": "meme_shocked_925381",
+    "t": "Empty mithai dabba found / Must be the cat"
+   }
+  ],
+  "meme.smile": [
+   {
+    "id": "meme_smile_f3815c",
+    "t": "Mom said yes / Dil garden garden hai"
+   },
+   {
+    "id": "meme_smile_214534",
+    "t": "First bite of mango / Worth the whole year"
+   },
+   {
+    "id": "meme_smile_bcdf9a",
+    "t": "Chai + pakora weather / Aur kya chahiye life me"
+   },
+   {
+    "id": "meme_smile_1c36f1",
+    "t": "That face when / Power comes back on"
+   },
+   {
+    "id": "meme_smile_ef0be1",
+    "t": "Mom made aloo paratha / Today is a holiday now"
+   },
+   {
+    "id": "meme_smile_09a615",
+    "t": "Bijli wapas aa gayi / Fan, I missed you"
+   },
+   {
+    "id": "meme_smile_a97313",
+    "t": "Guests cancelled last minute / Sofa stays mine"
+   },
+   {
+    "id": "meme_smile_da0d5a",
+    "t": "Found 500 in old jeans / Richest person in India"
+   },
+   {
+    "id": "meme_smile_41dae6",
+    "t": "Exam postponed / Kitaab band, TV on"
+   },
+   {
+    "id": "meme_smile_ac0bc0",
+    "t": "Last piece of cake / And nobody saw"
+   }
+  ],
+  "meme.weird": [
+   {
+    "id": "meme_weird_216087",
+    "t": "Trying to sneeze / Hold on, almost there"
+   },
+   {
+    "id": "meme_weird_c11178",
+    "t": "Tasting mom's kadha / Sab theek ho jayega"
+   },
+   {
+    "id": "meme_weird_752bae",
+    "t": "Tried a cute selfie / Got a passport photo"
+   },
+   {
+    "id": "meme_weird_d40f16",
+    "t": "Karela for dinner / Face: no comments"
+   },
+   {
+    "id": "meme_weird_9598c5",
+    "t": "Reading small print / Without my specs"
+   },
+   {
+    "id": "meme_weird_8a3586",
+    "t": "Holding a sneeze in a meeting / Survived, barely"
+   },
+   {
+    "id": "meme_weird_1542a9",
+    "t": "Mom: smile naturally / My natural smile:"
+   },
+   {
+    "id": "meme_weird_75517d",
+    "t": "Front camera opened / Even I got scared"
+   }
+  ],
+  "meme.family": [
+   {
+    "id": "meme_family_93f667",
+    "t": "Who started this? / Definitely not us"
+   },
+   {
+    "id": "meme_family_e92ccf",
+    "t": "Two brain cells / Sharing one weekend"
+   },
+   {
+    "id": "meme_family_134333",
+    "t": "Ek photo acchi lenge / Never happens, ever"
+   },
+   {
+    "id": "meme_family_ec99f4",
+    "t": "Group photo, take 47 / Someone always blinks"
+   },
+   {
+    "id": "meme_family_2524ae",
+    "t": "Couple goals / Fighting over the remote"
+   },
+   {
+    "id": "meme_family_7b7b2f",
+    "t": "Papa ka joke / Only Papa laughed"
+   },
+   {
+    "id": "meme_family_3ed126",
+    "t": "Siblings: daily fights / Photo mein best friends"
+   },
+   {
+    "id": "meme_family_12c1a1",
+    "t": "Hum do / Aur humara chips packet"
+   },
+   {
+    "id": "meme_family_a06db9",
+    "t": "Mom's 'just 5 min' / Was 2 hours at aunty's"
+   },
+   {
+    "id": "meme_family_3ea63a",
+    "t": "Family trip planned / 3 days to pack 1 car"
+   },
+   {
+    "id": "meme_family_c9c755",
+    "t": "Dosti full pakki hai / Bill kaun dega?"
+   },
+   {
+    "id": "meme_family_07136a",
+    "t": "Who ate the laddoos? / Definitely not us"
+   },
+   {
+    "id": "meme_family_f3e46c",
+    "t": "Saath rehte hain hum / Remote kiska hai?"
+   },
+   {
+    "id": "meme_family_bec3e9",
+    "t": "Family photo took 10 mins / I blinked in 9"
+   }
+  ],
+  "tada.pre": [
+   {
+    "id": "tada_pre_80b34a",
+    "t": "Quick, keep this before Mom sees"
+   },
+   {
+    "id": "tada_pre_aea5ab",
+    "t": "Museum called, they want this"
+   },
+   {
+    "id": "tada_pre_404479",
+    "t": "Future you will laugh so hard"
+   },
+   {
+    "id": "tada_pre_cb7e2d",
+    "t": "Save it before your thumb hits retake"
+   },
+   {
+    "id": "tada_pre_0eff6d",
+    "t": "This one goes in the wedding slideshow"
+   },
+   {
+    "id": "tada_pre_7a587d",
+    "t": "Grandkids will see this one day. Save it"
+   },
+   {
+    "id": "tada_pre_3b51d8",
+    "t": "Ye photo shaadi ke album mein jayegi"
+   },
+   {
+    "id": "tada_pre_dba8e5",
+    "t": "Rare face spotted. Save before it's gone"
+   },
+   {
+    "id": "tada_pre_b62e37",
+    "t": "Bas, isse better nahi hoga. Save karo"
+   },
+   {
+    "id": "tada_pre_64cf97",
+    "t": "Save it. Useful on their birthday"
+   },
+   {
+    "id": "tada_pre_cc4176",
+    "t": "Save karo, cousins ko jalana hai"
+   },
+   {
+    "id": "tada_pre_4c69df",
+    "t": "Jaldi save karo, evidence hai ye"
+   },
+   {
+    "id": "tada_pre_1f54f4",
+    "t": "Save it. Great birthday blackmail"
+   }
+  ],
+  "tada.save": [
+   {
+    "id": "tada_save_94962e",
+    "t": "+1 in the vault! Total {n} today 🎉"
+   },
+   {
+    "id": "tada_save_783433",
+    "t": "Ek aur +1! Aaj ki masti count: {n}"
+   },
+   {
+    "id": "tada_save_267bbc",
+    "t": "Balle! +1 save done, total {n} now"
+   },
+   {
+    "id": "tada_save_b1caa1",
+    "t": "+1! {n} today. Your gallery is getting famous"
+   },
+   {
+    "id": "tada_save_934666",
+    "t": "+1! That's {n}. Phone storage is nervous"
+   },
+   {
+    "id": "tada_save_36408b",
+    "t": "+1! {n} aaj. Album ka hero tu hai"
+   },
+   {
+    "id": "tada_save_9a7310",
+    "t": "+1 safe. {n} today, family archive grows"
+   },
+   {
+    "id": "tada_save_d4312d",
+    "t": "+1! {n} done. Mom's phone could never"
+   },
+   {
+    "id": "tada_save_0a82d6",
+    "t": "+1! {n} aaj ke. Gallery full masti"
+   },
+   {
+    "id": "tada_save_4b9700",
+    "t": "+1! {n} today. Retake button is jealous"
+   },
+   {
+    "id": "tada_save_2da95d",
+    "t": "+1! {n} today. Storage is judging you"
+   }
+  ],
+  "tada.share": [
+   {
+    "id": "tada_share_97dc65",
+    "t": "Send this, make someone's chai better"
+   },
+   {
+    "id": "tada_share_cd6699",
+    "t": "One tap = instant cousin giggles"
+   },
+   {
+    "id": "tada_share_2d75e4",
+    "t": "Bhej do group mein, dhamaka hoga"
+   },
+   {
+    "id": "tada_share_0495c3",
+    "t": "Forward worthy! No good morning needed"
+   },
+   {
+    "id": "tada_share_fc3055",
+    "t": "Send it before uncle's good morning flowers"
+   },
+   {
+    "id": "tada_share_cacdec",
+    "t": "Mom deserves this more than another forward"
+   },
+   {
+    "id": "tada_share_a88928",
+    "t": "Family group is boring today. Fix it"
+   },
+   {
+    "id": "tada_share_76503e",
+    "t": "Isse bhejo, group mein hassi ka bomb"
+   },
+   {
+    "id": "tada_share_79721b",
+    "t": "Your cousin needs this more than you do"
+   },
+   {
+    "id": "tada_share_135c1b",
+    "t": "Ek forward jo sach mein dekhenge"
+   }
+  ],
+  "tada.after": [
+   {
+    "id": "tada_after_16673e",
+    "t": "Wah ji wah, group hila diya!"
+   },
+   {
+    "id": "tada_after_9e0766",
+    "t": "Official family comedian badge earned"
+   },
+   {
+    "id": "tada_after_0d43bc",
+    "t": "Sent! Now watch the 😂 roll in"
+   },
+   {
+    "id": "tada_after_6ee046",
+    "t": "Done. Expect a voice note from Mom"
+   },
+   {
+    "id": "tada_after_8160ce",
+    "t": "Sent! The group chat just woke up"
+   },
+   {
+    "id": "tada_after_c3d215",
+    "t": "Bhej diya! Ab replies ka wait karo"
+   },
+   {
+    "id": "tada_after_71e531",
+    "t": "Delivered. Someone is typing..."
+   },
+   {
+    "id": "tada_after_e7d325",
+    "t": "Ho gaya! Mummy ka 'hahaha' aane wala hai"
+   },
+   {
+    "id": "tada_after_37eca9",
+    "t": "Sent. Someone will set this as DP"
+   },
+   {
+    "id": "tada_after_6168bb",
+    "t": "Sent! Good morning flowers, defeated"
+   },
+   {
+    "id": "tada_after_6f8544",
+    "t": "Sent! Now hide your phone"
+   },
+   {
+    "id": "tada_after_47d69f",
+    "t": "Bhej diya! Ab phone mute kar do"
+   },
+   {
+    "id": "tada_after_59bfdd",
+    "t": "Sent! Waiting for uncle's thumbs up"
+   }
+  ],
+  "tada.back": [
+   {
+    "id": "tada_back_d5bd42",
+    "t": "One more pose, I dare you!"
+   },
+   {
+    "id": "tada_back_a59a3f",
+    "t": "Your fans demand an encore"
+   },
+   {
+    "id": "tada_back_af270a",
+    "t": "Go back, make a weirder face"
+   },
+   {
+    "id": "tada_back_856021",
+    "t": "Ek last photo, promise! (maybe)"
+   },
+   {
+    "id": "tada_back_87bb54",
+    "t": "One more. Try the face you make at bills"
+   },
+   {
+    "id": "tada_back_73386a",
+    "t": "Now try your 'guests are here' face"
+   },
+   {
+    "id": "tada_back_278fcd",
+    "t": "Ab apna Monday morning face dikhao"
+   },
+   {
+    "id": "tada_back_31c080",
+    "t": "Next: the face you make at karela"
+   },
+   {
+    "id": "tada_back_fe9969",
+    "t": "Round 2: your best 'who ate my sweets' face"
+   },
+   {
+    "id": "tada_back_a80bd5",
+    "t": "Ek aur? Is baar full drama"
+   }
+  ],
+  "react.creature": [
+   {
+    "id": "react_creature_00427d",
+    "t": "Wait, is that a cousin or an alien?"
+   },
+   {
+    "id": "react_creature_36bad8",
+    "t": "10/10 would give treats right now"
+   },
+   {
+    "id": "react_creature_f2f41e",
+    "t": "POV: you turned into the house pet"
+   },
+   {
+    "id": "react_creature_adea21",
+    "t": "The neighbours' dog just got competition"
+   },
+   {
+    "id": "react_creature_afa7f9",
+    "t": "Bhoot bhi selfie maangega"
+   },
+   {
+    "id": "react_creature_49fb32",
+    "t": "Mom will still ask if you've eaten"
+   },
+   {
+    "id": "react_creature_aa11d6",
+    "t": "From human to pet in 0.2 seconds"
+   },
+   {
+    "id": "react_creature_b8c2f5",
+    "t": "Vampire at 2 am, raiding the fridge"
+   }
+  ],
+  "react.dress": [
+   {
+    "id": "react_dress_e8cb67",
+    "t": "That moustache knows all the secrets"
+   },
+   {
+    "id": "react_dress_0a89e8",
+    "t": "Dressed to impress the snack table"
+   },
+   {
+    "id": "react_dress_52b117",
+    "t": "Rishta aunty would approve this look"
+   },
+   {
+    "id": "react_dress_2b8dd7",
+    "t": "Crown on. Still asked to fetch water"
+   },
+   {
+    "id": "react_dress_acc031",
+    "t": "Is this the shaadi look? Approved"
+   },
+   {
+    "id": "react_dress_685395",
+    "t": "Specs on, IQ up by 50. Probably"
+   },
+   {
+    "id": "react_dress_8c33a4",
+    "t": "Ye toh poora filmy villain lag raha"
+   },
+   {
+    "id": "react_dress_fc909d",
+    "t": "A moustache this good needs a sherwani"
+   },
+   {
+    "id": "react_dress_568845",
+    "t": "Sir, your auto is waiting outside"
+   }
+  ],
+  "react.makeup": [
+   {
+    "id": "react_makeup_6cdbc1",
+    "t": "Ready for a magazine cover (or market)"
+   },
+   {
+    "id": "react_makeup_a857d4",
+    "t": "Kya chamak hai bhai, aankhein chundhiya gayi"
+   },
+   {
+    "id": "react_makeup_df0a9a",
+    "t": "That blush is doing overtime today"
+   },
+   {
+    "id": "react_makeup_9fac20",
+    "t": "Saj dhaj ke kahan chale janaab?"
+   },
+   {
+    "id": "react_makeup_f65694",
+    "t": "Ready for the function. Which one? Any"
+   },
+   {
+    "id": "react_makeup_d4574a",
+    "t": "Itna makeup, sirf selfie ke liye?"
+   },
+   {
+    "id": "react_makeup_622e14",
+    "t": "Even the ring light is jealous"
+   },
+   {
+    "id": "react_makeup_a246d9",
+    "t": "Full sangeet mode, on a Tuesday"
+   }
+  ],
+  "react.trippy": [
+   {
+    "id": "react_trippy_4c4efe",
+    "t": "Did physics just take a nap?"
+   },
+   {
+    "id": "react_trippy_e89532",
+    "t": "POV: sneezing in slow motion"
+   },
+   {
+    "id": "react_trippy_09c1c6",
+    "t": "Face of someone on a bumpy bus ride"
+   },
+   {
+    "id": "react_trippy_d08ccd",
+    "t": "Gravity is on leave today"
+   },
+   {
+    "id": "react_trippy_0bba08",
+    "t": "This is what 5 cups of chai looks like"
+   },
+   {
+    "id": "react_trippy_b3561d",
+    "t": "Duniya gol hai, aur tu bhi"
+   },
+   {
+    "id": "react_trippy_af4520",
+    "t": "Even the ceiling fan is confused"
+   }
+  ],
+  "caught": [
+   {
+    "id": "caught_2bd670",
+    "t": "Caught in 4K! Pure comedy gold"
+   },
+   {
+    "id": "caught_5c58fd",
+    "t": "Pakde gaye! Mast moment bana hai 😂"
+   },
+   {
+    "id": "caught_91a539",
+    "t": "Arre wah! Candid ka king hai tu"
+   },
+   {
+    "id": "caught_cfc254",
+    "t": "Better than 40 retries for one selfie"
+   },
+   {
+    "id": "caught_9bd311",
+    "t": "Accidentally better than the group photo"
+   },
+   {
+    "id": "caught_90eca0",
+    "t": "This beat every posed Sunday photo"
+   },
+   {
+    "id": "caught_32f4fc",
+    "t": "Bina pose diye blockbuster GIF bana"
+   },
+   {
+    "id": "caught_ea2cd9",
+    "t": "You didn't pose. That's why it's perfect"
+   },
+   {
+    "id": "caught_f900a2",
+    "t": "Unplanned, unfiltered, unbeatable"
+   },
+   {
+    "id": "caught_b7977e",
+    "t": "Your real laugh. Rarer than a quiet dinner"
+   },
+   {
+    "id": "caught_e09a40",
+    "t": "Asli hassi, zero acting"
+   },
+   {
+    "id": "caught_2e18dc",
+    "t": "This is the face Mom actually loves"
+   }
+  ],
+  "share.classic": [
+   {
+    "id": "share_classic_4b4d8b",
+    "t": "Too funny to hide in your gallery"
+   },
+   {
+    "id": "share_classic_c2b052",
+    "t": "A silly face beats a plain hello"
+   },
+   {
+    "id": "share_classic_9fafd8",
+    "t": "Send before uncle forwards it first"
+   },
+   {
+    "id": "share_classic_85ebbb",
+    "t": "Phone at 1%, priorities still clear"
+   },
+   {
+    "id": "share_classic_6fc451",
+    "t": "Not for the passport office. Share it"
+   },
+   {
+    "id": "share_classic_6cb03c",
+    "t": "Better than a forwarded flower pic"
+   },
+   {
+    "id": "share_classic_8bfe6d",
+    "t": "Drop this and mute the chat 😂"
+   },
+   {
+    "id": "share_classic_489e4f",
+    "t": "Even mom won't say delete this"
+   },
+   {
+    "id": "share_classic_58092e",
+    "t": "Light jaane se pehle bhej do"
+   },
+   {
+    "id": "share_classic_9fb76e",
+    "t": "Chacha ji ke forward se behtar"
+   },
+   {
+    "id": "share_classic_aaf9c5",
+    "t": "Share before your brother sets it as DP"
+   },
+   {
+    "id": "share_classic_3c73f3",
+    "t": "Beats your school ID photo by miles"
+   },
+   {
+    "id": "share_classic_8c2125",
+    "t": "Send before cousin calls it edited"
+   },
+   {
+    "id": "share_classic_32bfb7",
+    "t": "Sharma ji ke bete se toh behtar hai"
+   },
+   {
+    "id": "share_classic_c44d56",
+    "t": "Khali bottle bharne se aasaan hai"
+   },
+   {
+    "id": "share_classic_7f1c2e",
+    "t": "Report card se zyada safe share hai"
+   },
+   {
+    "id": "share_classic_1b1d3c",
+    "t": "Bhej do, hassi tax free hai"
+   }
+  ],
+  "share.onetap": [
+   {
+    "id": "share_onetap_ee2e00",
+    "t": "Ek tap mein hassi bhejo 😂"
+   },
+   {
+    "id": "share_onetap_f8f3c1",
+    "t": "Better than good morning text"
+   },
+   {
+    "id": "share_onetap_8f04ad",
+    "t": "Tap once. Blame the camera"
+   },
+   {
+    "id": "share_onetap_ec432e",
+    "t": "One tap, zero family lecture"
+   },
+   {
+    "id": "share_onetap_02a1fc",
+    "t": "Tap karo, tiffin baad mein"
+   },
+   {
+    "id": "share_onetap_b0e68e",
+    "t": "Mom will ask if you ate yet"
+   },
+   {
+    "id": "share_onetap_575a30",
+    "t": "Dad will zoom in for sure"
+   },
+   {
+    "id": "share_onetap_6c109a",
+    "t": "Brace for Mom's voice note"
+   },
+   {
+    "id": "share_onetap_2be37d",
+    "t": "Uncle will reply \"Nice pic\""
+   },
+   {
+    "id": "share_onetap_e2a040",
+    "t": "Papa ka 👍 reply pakka hai"
+   },
+   {
+    "id": "share_onetap_120a3a",
+    "t": "Mama ji ka sticker aayega"
+   },
+   {
+    "id": "share_onetap_ec4696",
+    "t": "Buaji ka sawal aane wala hai"
+   }
+  ],
+  "share.reward": [
+   {
+    "id": "share_reward_2b3358",
+    "t": "Share once, unlock {m} min of all PRO effects"
+   },
+   {
+    "id": "share_reward_6d74f3",
+    "t": "One share = {m} min free PRO fun! 🎁"
+   },
+   {
+    "id": "share_reward_ac5a52",
+    "t": "Share karo, {m} min PRO free pao!"
+   },
+   {
+    "id": "share_reward_2d5add",
+    "t": "Gift a laugh, get {m} min of PRO magic"
+   },
+   {
+    "id": "share_reward_73d56a",
+    "t": "Cheaper than dhaniya: 1 share, {m} min PRO"
+   },
+   {
+    "id": "share_reward_47adb4",
+    "t": "Zero bargaining: 1 share = {m} min PRO"
+   },
+   {
+    "id": "share_reward_a96046",
+    "t": "No coupon code. Share for {m} min PRO"
+   },
+   {
+    "id": "share_reward_d0a287",
+    "t": "Free PRO for {m} min. No forms to fill"
+   },
+   {
+    "id": "share_reward_956679",
+    "t": "1 share = {m} min PRO. Full paisa vasool"
+   },
+   {
+    "id": "share_reward_4be6e6",
+    "t": "Ek share, {m} min PRO. Mast jugad hai"
+   },
+   {
+    "id": "share_reward_50a64b",
+    "t": "Ek share = {m} min PRO, bill zero yaar"
+   }
+  ],
+  "share.motd": [
+   {
+    "id": "share_motd_23cd91",
+    "t": "Aaj ka masti meter:"
+   },
+   {
+    "id": "share_motd_9783b2",
+    "t": "Breaking family news:"
+   },
+   {
+    "id": "share_motd_8bba47",
+    "t": "My brain all day:"
+   },
+   {
+    "id": "share_motd_16cb97",
+    "t": "When guests say \"just 5 min\":"
+   },
+   {
+    "id": "share_motd_d30423",
+    "t": "Before & after evening chai:"
+   },
+   {
+    "id": "share_motd_aac505",
+    "t": "Evidence for the family jury:"
+   },
+   {
+    "id": "share_motd_78486e",
+    "t": "Me during a long phone call:"
+   },
+   {
+    "id": "share_motd_4ebe8f",
+    "t": "Neend khulne ke 4 stages:"
+   }
+  ],
+  "notif.moment": [
+   {
+    "id": "notif_moment_90f3a2",
+    "t": "Caught a funny moment of yours! 👀"
+   },
+   {
+    "id": "notif_moment_a987b6",
+    "t": "Tap to meet your silliest face yet"
+   },
+   {
+    "id": "notif_moment_ad8efe",
+    "t": "Warning: this clip causes giggles"
+   },
+   {
+    "id": "notif_moment_bc8a04",
+    "t": "Wait till Dad sees this moment!"
+   },
+   {
+    "id": "notif_moment_ce042d",
+    "t": "Ek kadak funny moment ready hai"
+   },
+   {
+    "id": "notif_moment_179ba2",
+    "t": "A moment worth more than 40 selfies"
+   },
+   {
+    "id": "notif_moment_c654ac",
+    "t": "Your best face today? It's inside"
+   },
+   {
+    "id": "notif_moment_1cd213",
+    "t": "This one beats your passport photo"
+   },
+   {
+    "id": "notif_moment_f79367",
+    "t": "Apna asli funny face dekho"
+   },
+   {
+    "id": "notif_moment_f1360a",
+    "t": "Ready: proof you're the funny one"
+   },
+   {
+    "id": "notif_moment_f2fd4b",
+    "t": "Warning: don't open while drinking chai"
+   }
+  ],
+  "notif.quest": [
+   {
+    "id": "notif_quest_202fb8",
+    "t": "Almost there! Just 1 more snap",
+    "task": "any"
+   },
+   {
+    "id": "notif_quest_293ba7",
+    "t": "{k} effects left. Dinner can wait!",
+    "task": "effects"
+   },
+   {
+    "id": "notif_quest_76ce07",
+    "t": "Finish your share quest before chai",
+    "task": "share"
+   },
+   {
+    "id": "notif_quest_1e7a99",
+    "t": "3 effects try kar, quest jeet le",
+    "task": "effects"
+   },
+   {
+    "id": "notif_quest_900511",
+    "t": "1 GIF left. Faster than boiling chai",
+    "task": "gif"
+   },
+   {
+    "id": "notif_quest_61e574",
+    "t": "1 share left. Wake up the family group",
+    "task": "share"
+   },
+   {
+    "id": "notif_quest_0b1d15",
+    "t": "{k} effects left. Pick the silliest",
+    "task": "effects"
+   },
+   {
+    "id": "notif_quest_2caa0e",
+    "t": "Ek GIF bana, quest complete",
+    "task": "gif"
+   },
+   {
+    "id": "notif_quest_ab47d2",
+    "t": "Share 1, quest done, chai earned",
+    "task": "share"
+   },
+   {
+    "id": "notif_quest_b0bc3d",
+    "t": "Quest almost done. Finish it with chai",
+    "task": "any"
+   }
+  ],
+  "notif.streak": [
+   {
+    "id": "notif_streak_7f6907",
+    "t": "One silly snap saves your streak"
+   },
+   {
+    "id": "notif_streak_229c20",
+    "t": "Your streak wants a funny face"
+   },
+   {
+    "id": "notif_streak_800cbf",
+    "t": "Bas ek photo, streak safe rahegi"
+   },
+   {
+    "id": "notif_streak_09f7dd",
+    "t": "5 seconds = streak protected!"
+   },
+   {
+    "id": "notif_streak_6becfd",
+    "t": "Save your streak before Mom calls!"
+   },
+   {
+    "id": "notif_streak_323c79",
+    "t": "Your streak is hanging by one laugh"
+   },
+   {
+    "id": "notif_streak_c849d4",
+    "t": "Streak bacha lo, bas ek snap maaro"
+   },
+   {
+    "id": "notif_streak_43a4aa",
+    "t": "Chai ke saath streak bhi bacha lo"
+   },
+   {
+    "id": "notif_streak_525b1d",
+    "t": "Streak alert: make a karela face"
+   }
+  ],
+  "notif.comeback": [
+   {
+    "id": "notif_comeback_bc980e",
+    "t": "Camera missed your best grin! 😄"
+   },
+   {
+    "id": "notif_comeback_d0b067",
+    "t": "Kahan gayab ho? Masti miss ki!"
+   },
+   {
+    "id": "notif_comeback_dfd8c4",
+    "t": "Family group needs fresh memes"
+   },
+   {
+    "id": "notif_comeback_23991d",
+    "t": "The family group is too quiet today"
+   },
+   {
+    "id": "notif_comeback_74da25",
+    "t": "Group mein sannata hai, kuch daal do"
+   },
+   {
+    "id": "notif_comeback_2f9b33",
+    "t": "Your camera's funniest user is missing"
+   },
+   {
+    "id": "notif_comeback_2f0e2d",
+    "t": "Good morning flowers are winning again"
+   },
+   {
+    "id": "notif_comeback_07d4fc",
+    "t": "Bored of forwards? Make your own"
+   },
+   {
+    "id": "notif_comeback_1da713",
+    "t": "Ek funny photo, mood set"
+   },
+   {
+    "id": "notif_comeback_5893d5",
+    "t": "Rescue the family group from forwards"
+   }
+  ],
+  "fest.christmas": [
+   {
+    "id": "fest_christmas_199a2c",
+    "t": "Ho ho ho, mast photo hai!"
+   },
+   {
+    "id": "fest_christmas_218d73",
+    "t": "Merry & mildly goofy"
+   },
+   {
+    "id": "fest_christmas_649daf",
+    "t": "Santa ko ye photo bhejo"
+   },
+   {
+    "id": "fest_christmas_68413b",
+    "t": "Cake + chaos = Christmas"
+   },
+   {
+    "id": "fest_christmas_f1174a",
+    "t": "Santa, plum cake, repeat"
+   },
+   {
+    "id": "fest_christmas_2e6c5e",
+    "t": "Dear Santa, I was mostly good"
+   },
+   {
+    "id": "fest_christmas_70235d",
+    "t": "Secret Santa: Mom, as usual"
+   },
+   {
+    "id": "fest_christmas_02c408",
+    "t": "Jingle bells, chai smells"
+   },
+   {
+    "id": "fest_christmas_166441",
+    "t": "Your gift: this face"
+   },
+   {
+    "id": "fest_christmas_a9fc50",
+    "t": "Ho ho ho, cake kahan hai?"
+   }
+  ],
+  "fest.newyear": [
+   {
+    "id": "fest_newyear_a7acc6",
+    "t": "New year, same goofy me 🎉"
+   },
+   {
+    "id": "fest_newyear_b350a0",
+    "t": "Resolution: laugh louder"
+   },
+   {
+    "id": "fest_newyear_6bc86a",
+    "t": "Naya saal, naye poses!"
+   },
+   {
+    "id": "fest_newyear_f8fae6",
+    "t": "Resolution: same face, louder"
+   },
+   {
+    "id": "fest_newyear_43fe77",
+    "t": "2027: still goofy, now in HD"
+   },
+   {
+    "id": "fest_newyear_53b637",
+    "t": "Awake till 12 for this face"
+   },
+   {
+    "id": "fest_newyear_e9b777",
+    "t": "New year, old chai, same me"
+   },
+   {
+    "id": "fest_newyear_19bf20",
+    "t": "Naya saal, naya filter"
+   },
+   {
+    "id": "fest_newyear_cefacb",
+    "t": "Gym from Jan 1. Pakka"
+   },
+   {
+    "id": "fest_newyear_92bcf8",
+    "t": "Awake till 12, asleep at 12:01"
+   }
+  ],
+  "fest.sankranti": [
+   {
+    "id": "fest_sankranti_96f46d",
+    "t": "Kai po che! Best shot!"
+   },
+   {
+    "id": "fest_sankranti_11a27c",
+    "t": "Rooftop selfie specialist"
+   },
+   {
+    "id": "fest_sankranti_68be00",
+    "t": "Meetha bolo, mast haso"
+   },
+   {
+    "id": "fest_sankranti_d059a1",
+    "t": "Patang kati, hassi nahi"
+   },
+   {
+    "id": "fest_sankranti_517ba9",
+    "t": "Til-gul lo, goofy bolo"
+   },
+   {
+    "id": "fest_sankranti_cd991c",
+    "t": "On the rooftop since 6 am"
+   },
+   {
+    "id": "fest_sankranti_f08c57",
+    "t": "Manja in hand, chikki in mouth"
+   },
+   {
+    "id": "fest_sankranti_fda2b4",
+    "t": "My kite > your kite"
+   },
+   {
+    "id": "fest_sankranti_62d3e0",
+    "t": "Pongal pot, full heart"
+   },
+   {
+    "id": "fest_sankranti_084fc5",
+    "t": "Lost 3 kites, ate 5 laddoos"
+   },
+   {
+    "id": "fest_sankranti_06a0ec",
+    "t": "Kai po che! Mine fell first"
+   },
+   {
+    "id": "fest_sankranti_51e97a",
+    "t": "Rooftop king, zero kite skill"
+   }
+  ],
+  "fest.republic": [
+   {
+    "id": "fest_republic_017a85",
+    "t": "Jai Hind with a big grin"
+   },
+   {
+    "id": "fest_republic_03256e",
+    "t": "Parade on TV, jalebi in hand"
+   },
+   {
+    "id": "fest_republic_22b8e4",
+    "t": "Up early, just for the parade"
+   },
+   {
+    "id": "fest_republic_7207ff",
+    "t": "Proudly Indian, happily goofy"
+   },
+   {
+    "id": "fest_republic_09cea9",
+    "t": "26 Jan: family, parade, laddoo"
+   },
+   {
+    "id": "fest_republic_a3db9a",
+    "t": "Mera Bharat, meri muskaan"
+   },
+   {
+    "id": "fest_republic_e24c25",
+    "t": "Sab saath, sab khush"
+   },
+   {
+    "id": "fest_republic_f68576",
+    "t": "Tricolour barfi, big smiles"
+   },
+   {
+    "id": "fest_republic_2c7a9e",
+    "t": "Jai Hind! Jalebi kab milegi?"
+   },
+   {
+    "id": "fest_republic_1aa808",
+    "t": "Parade on TV, blanket still on"
+   }
+  ],
+  "fest.holi": [
+   {
+    "id": "fest_holi_b34394",
+    "t": "Too colorful to recognize"
+   },
+   {
+    "id": "fest_holi_7c3de4",
+    "t": "Bura na mano, selfie hai"
+   },
+   {
+    "id": "fest_holi_2ca856",
+    "t": "Gujiya powered giggles"
+   },
+   {
+    "id": "fest_holi_c4d215",
+    "t": "Pink face, no regrets"
+   },
+   {
+    "id": "fest_holi_d90b3a",
+    "t": "Gujiya count: lost track"
+   },
+   {
+    "id": "fest_holi_e3e985",
+    "t": "Rang laga, pehchaan gayi"
+   },
+   {
+    "id": "fest_holi_c059be",
+    "t": "Still finding gulaal in my ear"
+   },
+   {
+    "id": "fest_holi_1e187a",
+    "t": "Washing this off till Monday"
+   },
+   {
+    "id": "fest_holi_767034",
+    "t": "Pehle gujiya, phir rang"
+   },
+   {
+    "id": "fest_holi_373fc3",
+    "t": "Holi hai! Tu kaun hai?"
+   },
+   {
+    "id": "fest_holi_cbba8a",
+    "t": "Even Mom walked right past me"
+   },
+   {
+    "id": "fest_holi_4265d1",
+    "t": "White tee was a big mistake"
+   }
+  ]
+ },
+ "ui": {
+  "busyT": "Making your GIF…",
+  "hint": "Show me your face!",
+  "proTop": "👑 PRO",
+  "statT": "Starting",
+  "camBack": "📷 Camera",
+  "chgPhoto": "🔄 Change",
+  "dealPillT": "Deal",
+  "proOnT": "PRO",
+  "pro": "👑 PRO · tap the middle to unlock",
+  "adj": "✨ Touch up",
+  "holdStill": "🧍 Hold still for a sharp background",
+  "fname": "Normal",
+  "mlabel": "Tap the middle to snap",
+  "spAdd": "Tap photos to pick them",
+  "eRwNo": "Later",
+  "eRwGo": "🎁 Pick my effect",
+  "eStNo": "Later",
+  "eStBooth": "or make 3 in the photo booth 📸",
+  "eCKeep": "💾 Keep it",
+  "eRlMake": "🎞️ Make my reel",
+  "eRlBye": "Bye for now 👋",
+  "eRAgain": "🔁 Again",
+  "eRDone": "Done",
+  "eFtNo": "Not now",
+  "eFtGo": "📤 Share to unlock",
+  "eGKeep": "✅ Keep it",
+  "eGMore": "🔄 Try another",
+  "npYes": "🔔 Yes, remind me",
+  "npNo": "Not now",
+  "gifCoach": "🎞️ Try GIF mode! Make your face move",
+  "mhint": "Open your mouth wide! 😮",
+  "stL": "Before",
+  "camWhy": "70+ funny faces, glam looks and GIFs",
+  "goBtn": "📸 Start the camera",
+  "status": "Your photos stay on your phone",
+  "sampleBtn": "Try a sample face",
+  "photoBtn": "Use a photo",
+  "legalOk": "OK",
+  "obGo": "Let's get goofy!",
+  "dgSkip": "Skip tutorial ›",
+  "popGo": "🫧 Bubble Buster",
+  "chTip": "Pop as many bubbles as you can!",
+  "chE1": "You popped",
+  "chE3": "bubbles in 10 seconds!",
+  "chShare": "📤 Share my score",
+  "chAgain": "🔁 Play again",
+  "chVid": "🎬 Save video",
+  "chDone": "Done",
+  "profBack": "‹ Camera",
+  "pName": "Guest",
+  "pSub": "Not signed in. Everything works without an account.",
+  "pSign": "Sign in with Google",
+  "pPremT": "👑 Goofy Cam Premium",
+  "pPremS": "All PRO effects, no ads, no watermark option. One-time purchase.",
+  "pBuy": "Unlock",
+  "pRestore": "Restore purchase",
+  "pRate": "⭐ Rate Goofy Cam",
+  "pShareApp": "📤 Share Goofy Cam",
+  "sAdPriv": "Ad privacy choices",
+  "sugPolish": "✨ Polish it",
+  "sugSend": "Send",
+  "remRow": "🔔 Fun reminders",
+  "pHelp": "Contact support",
+  "pDel": "Delete all my data",
+  "legBack": "‹ Back",
+  "legT": "Privacy",
+  "bpT": "Beauty",
+  "bpX": "Done",
+  "shareTitle": "Share your goofy creation",
+  "shareX": "Cancel",
+  "revBack": "✕ Retake",
+  "tdEdit": "✏️ Edit",
+  "edReset": "↺ Reset",
+  "edDone": "✓ Done",
+  "gifPlay": "▶ Play my GIF",
+  "edHold": "Hold to compare 👆",
+  "brFix": "✏️ Fix cut-out",
+  "brDone": "Done",
+  "edBusyT": "Finding you…",
+  "edOpen": "✨ Edit",
+  "mkGif": "🎞️ Make it a GIF",
+  "guBtn": "✨ Goofy up",
+  "prBtn": "💄 Make it pretty",
+  "tdGif": "🎞️ Make it a GIF",
+  "revSaveT": "Save",
+  "gamesBack": "‹ Camera",
+  "galBack": "‹ Camera",
+  "vBack": "‹ Back",
+  "vTitle": "Photo",
+  "eExStay": "😄 Stay",
+  "eExGo": "Exit",
+  "eShrGo": "📤 Share it",
+  "eGameGo": "▶ Play now",
+  "eGameNo": "Maybe later"
+ }
+}
