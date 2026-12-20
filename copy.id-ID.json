@@ -1,0 +1,1849 @@
+{
+ "lang": "id-ID",
+ "packs": {
+  "gif.creature": [
+   {
+    "t": "Vampir takut sama Emak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_6029a4"
+   },
+   {
+    "t": "Alien nanya password WiFi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_96106d"
+   },
+   {
+    "t": "Robot butuh kopi dulu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_adcbb2"
+   },
+   {
+    "t": "Muka imut, PR belum dikerjain",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_55a07e"
+   },
+   {
+    "t": "Serigala, tapi takut cicak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_5e08c6"
+   },
+   {
+    "t": "Alien nyari colokan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_53b636"
+   },
+   {
+    "t": "Robot error, belum sarapan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_5b3fb0"
+   },
+   {
+    "t": "Alien mudik, bawa oleh-oleh",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_4de7a0"
+   },
+   {
+    "t": "Anjing penjaga gorengan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_4cbc3d"
+   },
+   {
+    "t": "Vampir bangun jam 12 siang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_creature_id_bf1bcb"
+   }
+  ],
+  "gif.dress": [
+   {
+    "t": "Raja, tapi disuruh cuci piring",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_51de96"
+   },
+   {
+    "t": "Kumis Bapak, gaya aku",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_41dd9a"
+   },
+   {
+    "t": "Kacamata baru, nilai sama",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_0ae3fe"
+   },
+   {
+    "t": "Siap kondangan dalam 2 detik",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_082485"
+   },
+   {
+    "t": "Topi keren buat ke warung",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_c8acdd"
+   },
+   {
+    "t": "Gaya bos, uang jajan pas-pasan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_5a0892"
+   },
+   {
+    "t": "Kumis tebal, nyali tipis",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_65fb94"
+   },
+   {
+    "t": "Kacamata hitam, mati lampu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_9df607"
+   },
+   {
+    "t": "Om-om di setiap kondangan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_ef734c"
+   },
+   {
+    "t": "Gaya sultan, saldo tipis",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_dress_id_fb2fd2"
+   }
+  ],
+  "gif.makeup": [
+   {
+    "t": "Siap ke pasar, full makeup",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_970631"
+   },
+   {
+    "t": "Karpet merah? Ruang tamu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_5bbd09"
+   },
+   {
+    "t": "Dandan sejam, keluar 5 menit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_c57ef3"
+   },
+   {
+    "t": "Cantik buat buang sampah",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_c6a780"
+   },
+   {
+    "t": "Lipstik on, sandal jepit on",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_1d2a46"
+   },
+   {
+    "t": "Tante: aduh, cantiknya!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_9bc7a7"
+   },
+   {
+    "t": "Siap arisan, arisannya besok",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_97bc63"
+   },
+   {
+    "t": "Glowing sampai lampu minder",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_173d2f"
+   },
+   {
+    "t": "Full makeup, rebahan doang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_b871ca"
+   },
+   {
+    "t": "Semua ini demi satu selfie",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_makeup_id_f9a3a6"
+   }
+  ],
+  "gif.trippy": [
+   {
+    "t": "Kepala muter, cicilan juga",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_6f93df"
+   },
+   {
+    "t": "Habis naik odong-odong",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_4df5a6"
+   },
+   {
+    "t": "Muka habis 3 gelas kopi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_b719bf"
+   },
+   {
+    "t": "Gravitasi lagi cuti",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_4e1707"
+   },
+   {
+    "t": "Naik angkot jalan berlubang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_ab5643"
+   },
+   {
+    "t": "Senin pagi, otak belum datang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_57c191"
+   },
+   {
+    "t": "Malam sebelum ujian",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_49b90f"
+   },
+   {
+    "t": "Lihat kipas angin jam 2 pagi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_e92105"
+   },
+   {
+    "t": "Habis makan siang kondangan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_a737dc"
+   },
+   {
+    "t": "Sinyal 1 bar, otak juga",
+    "h": false,
+    "scope": "indonesia",
+    "id": "gif_trippy_id_aa0241"
+   }
+  ],
+  "meme.shocked": [
+   {
+    "t": "Emak: sini sebentar / Otak: panik total",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_026da1"
+   },
+   {
+    "t": "Tamu datang lebih awal / Rumah belum disapu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_1f2152"
+   },
+   {
+    "t": "Baterai 1% / Charger di mana?!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_c5ddb9"
+   },
+   {
+    "t": "Kaleng biskuit dibuka / Isinya benang jahit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_03bde5"
+   },
+   {
+    "t": "Tante: kapan nikah? / Aku: sinyal hilang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_9f89fe"
+   },
+   {
+    "t": "Gorengan terakhir / Sudah diambil Om",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_303217"
+   },
+   {
+    "t": "Ada cicak di bantal / Rumah dijual saja",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_ed51b1"
+   },
+   {
+    "t": "Tagihan listrik datang / Semua AC dimatikan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_7ad498"
+   },
+   {
+    "t": "Ojol bilang 5 menit / Sudah 40 menit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_bd2f49"
+   },
+   {
+    "t": "Emak buka HP-ku / Saatnya pura-pura tidur",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_shocked_id_f31848"
+   }
+  ],
+  "meme.smile": [
+   {
+    "t": "Emak bilang boleh / Hati langsung adem",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_ce1288"
+   },
+   {
+    "t": "Gajian datang / Keranjang belanja dibayar",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_a2cf32"
+   },
+   {
+    "t": "Lampu nyala lagi / Kipas, aku rindu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_81ddff"
+   },
+   {
+    "t": "Tamu batal datang / Sofa tetap milikku",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_91e2d6"
+   },
+   {
+    "t": "Nemu 50 ribu di celana / Orang terkaya se-RT",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_b3dbb1"
+   },
+   {
+    "t": "Libur dadakan / Alarm pensiun",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_4871c1"
+   },
+   {
+    "t": "Gorengan masih panas / Hidup terasa lengkap",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_a5dca2"
+   },
+   {
+    "t": "Hujan, ada mi instan / Apa lagi yang kurang?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_222f02"
+   },
+   {
+    "t": "Potongan kue terakhir / Nggak ada yang lihat",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_928e52"
+   },
+   {
+    "t": "Remote ketemu / Di bawah kucing",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_smile_id_9b6ffe"
+   }
+  ],
+  "meme.weird": [
+   {
+    "t": "Mau kedip sebelah / Dua-duanya ikut",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_5a61db"
+   },
+   {
+    "t": "Makan sambal level 10 / Wajah langsung pamit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_22f0f2"
+   },
+   {
+    "t": "Coba selfie imut / Hasilnya foto KTP",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_7dbec0"
+   },
+   {
+    "t": "Minum jamu pahit / Muka: tanpa komentar",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_abb92a"
+   },
+   {
+    "t": "Baca tulisan kecil / Tanpa kacamata",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_f9f36e"
+   },
+   {
+    "t": "Tahan bersin saat rapat / Selamat, hampir",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_4dd067"
+   },
+   {
+    "t": "Emak: senyum natural / Senyum naturalku:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_ea3b3b"
+   },
+   {
+    "t": "Kamera depan terbuka / Aku sendiri kaget",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_7d8719"
+   },
+   {
+    "t": "Gigit jeruk nipis / Kirain jeruk manis",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_eea034"
+   },
+   {
+    "t": "Es teh terlalu cepat / Otak beku seketika",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_weird_id_012b0a"
+   }
+  ],
+  "meme.family": [
+   {
+    "t": "Siapa yang mulai? / Jelas bukan kami",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_cf86ea"
+   },
+   {
+    "t": "Foto keluarga ke-47 / Selalu ada yang kedip",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_3d0613"
+   },
+   {
+    "t": "Baju seragam lebaran / Tak ada yang setuju",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_9978f7"
+   },
+   {
+    "t": "Lelucon Bapak / Cuma Bapak yang ketawa",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_397b6a"
+   },
+   {
+    "t": "Kakak adik berantem / Di foto akur banget",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_d448fe"
+   },
+   {
+    "t": "Kita berdua / Dan sebungkus kerupuk",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_35b4b8"
+   },
+   {
+    "t": "Emak: 5 menit saja / Pulang 2 jam kemudian",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_bd9393"
+   },
+   {
+    "t": "Mudik satu mobil / Bawaan tiga truk",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_dc6365"
+   },
+   {
+    "t": "Pasangan serasi / Rebutan remote",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_9e9d0b"
+   },
+   {
+    "t": "Kue lebaran habis / Pasti ulah kucing",
+    "h": false,
+    "scope": "indonesia",
+    "id": "meme_family_id_407643"
+   }
+  ],
+  "tada.pre": [
+   {
+    "t": "Simpan cepat sebelum Emak lihat",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_caf249"
+   },
+   {
+    "t": "Museum nelpon, mereka mau foto ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_b53eba"
+   },
+   {
+    "t": "Simpan. Nanti kamu ketawa sendiri",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_b153b9"
+   },
+   {
+    "t": "Simpan sebelum jempol tekan ulang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_4367b4"
+   },
+   {
+    "t": "Ini masuk slideshow nikahan nanti",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_ff1266"
+   },
+   {
+    "t": "Simpan, buat bahan ulang tahun dia",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_5636da"
+   },
+   {
+    "t": "Wajah langka. Simpan sebelum hilang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_4ac6bc"
+   },
+   {
+    "t": "Udah, nggak bakal lebih bagus. Simpan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_a151e0"
+   },
+   {
+    "t": "Simpan, buat pamer ke sepupu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_b9fef5"
+   },
+   {
+    "t": "Simpan cepat, ini barang bukti",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_pre_id_28bf77"
+   }
+  ],
+  "tada.save": [
+   {
+    "t": "+1 tersimpan! Hari ini {n} 🎉",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_758fbc"
+   },
+   {
+    "t": "+1 lagi! Total {n} hari ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_809382"
+   },
+   {
+    "t": "+1! {n} hari ini. Galeri makin terkenal",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_21afe7"
+   },
+   {
+    "t": "+1! Sudah {n}. Memori HP mulai gugup",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_24379d"
+   },
+   {
+    "t": "+1! {n} hari ini. Album keluarga bertambah",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_0d5bb7"
+   },
+   {
+    "t": "+1! {n} foto. HP Emak kalah jauh",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_cae0f9"
+   },
+   {
+    "t": "+1! {n} hari ini. Tombol ulang cemburu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_994975"
+   },
+   {
+    "t": "+1 aman. Hari ini {n}, lanjut!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_27a281"
+   },
+   {
+    "t": "+1! {n} hari ini. Kucing pun terkesan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_9e99a5"
+   },
+   {
+    "t": "+1! Sudah {n}. Galeri penuh tawa",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_save_id_582a11"
+   }
+  ],
+  "tada.share": [
+   {
+    "t": "Kirim ke grup WA keluarga, pasti rame",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_b5d0a1"
+   },
+   {
+    "t": "Satu tap, sepupu langsung ngakak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_75bdc4"
+   },
+   {
+    "t": "Lebih seru dari stiker selamat pagi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_cb20ce"
+   },
+   {
+    "t": "Kirim sebelum Om kirim bunga selamat pagi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_6bf795"
+   },
+   {
+    "t": "Grup keluarga lagi sepi. Ramaikan!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_afe5ca"
+   },
+   {
+    "t": "Emak pantas dapat ini, bukan pesan berantai",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_bca326"
+   },
+   {
+    "t": "Sepupumu butuh ini lebih dari kamu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_095fa8"
+   },
+   {
+    "t": "Kirim, biar ada yang ketawa hari ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_1a5cbc"
+   },
+   {
+    "t": "Bikin HP seseorang bergetar bahagia",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_24739e"
+   },
+   {
+    "t": "Kirim sekarang, sebelum berubah pikiran",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_share_id_875876"
+   }
+  ],
+  "tada.after": [
+   {
+    "t": "Terkirim! Tunggu banjir 😂",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_baf298"
+   },
+   {
+    "t": "Terkirim! Grup keluarga langsung bangun",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_55da07"
+   },
+   {
+    "t": "Selesai. Siap-siap voice note dari Emak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_c9fb85"
+   },
+   {
+    "t": "Terkirim. Ada yang lagi mengetik...",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_447bc3"
+   },
+   {
+    "t": "Terkirim. Pasti ada yang jadikan foto profil",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_c5eacf"
+   },
+   {
+    "t": "Terkirim! Bunga selamat pagi kalah telak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_b1dd97"
+   },
+   {
+    "t": "Terkirim! Sekarang sembunyikan HP-mu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_d2a43e"
+   },
+   {
+    "t": "Terkirim! Tunggu jempol dari Om",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_acffd7"
+   },
+   {
+    "t": "Gelar pelawak keluarga: resmi milikmu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_65332d"
+   },
+   {
+    "t": "Terima kasih! Tawanya sudah berangkat",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_after_id_df7f80"
+   }
+  ],
+  "tada.back": [
+   {
+    "t": "Satu pose lagi, berani?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_9b78ca"
+   },
+   {
+    "t": "Penggemar minta tambahan!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_2c9ec1"
+   },
+   {
+    "t": "Balik lagi, bikin muka lebih aneh",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_4b14c5"
+   },
+   {
+    "t": "Satu foto lagi, janji! (mungkin)",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_3a04ca"
+   },
+   {
+    "t": "Sekarang muka lihat tagihan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_6bedde"
+   },
+   {
+    "t": "Coba muka 'tamu sudah datang'",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_a7dbfb"
+   },
+   {
+    "t": "Tunjukkan muka Senin pagimu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_58e29f"
+   },
+   {
+    "t": "Berikutnya: muka makan pare",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_184ed8"
+   },
+   {
+    "t": "Ronde 2: muka 'siapa makan kueku'",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_aa1459"
+   },
+   {
+    "t": "Lagi? Kali ini full drama",
+    "h": false,
+    "scope": "indonesia",
+    "id": "tada_back_id_c17d93"
+   }
+  ],
+  "react.creature": [
+   {
+    "t": "Tunggu, itu sepupu atau alien?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_339995"
+   },
+   {
+    "t": "Nilai 10, kasih camilan sekarang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_f032e6"
+   },
+   {
+    "t": "Selamat, kamu jadi hewan peliharaan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_e914ac"
+   },
+   {
+    "t": "Anjing tetangga punya saingan baru",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_db8fe3"
+   },
+   {
+    "t": "Emak tetap tanya: sudah makan belum?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_bcad66"
+   },
+   {
+    "t": "Dari manusia jadi kucing dalam 0,2 detik",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_76279b"
+   },
+   {
+    "t": "Vampir jam 2 pagi, bongkar kulkas",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_492032"
+   },
+   {
+    "t": "Robot ini perlu update. Atau kopi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_5a7df4"
+   },
+   {
+    "t": "Alien mendarat, langsung cari gorengan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_e4b604"
+   },
+   {
+    "t": "Ada yang kasih biskuit ke anak anjing ini?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_creature_id_ac87a7"
+   }
+  ],
+  "react.dress": [
+   {
+    "t": "Kumis itu tahu semua gosip keluarga",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_9498c4"
+   },
+   {
+    "t": "Siap tampil di meja prasmanan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_8b2b8a"
+   },
+   {
+    "t": "Tante kondangan pasti setuju",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_473c09"
+   },
+   {
+    "t": "Pakai mahkota, tetap disuruh ambil air",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_d61c23"
+   },
+   {
+    "t": "Kacamata on, IQ naik 50. Mungkin",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_a68861"
+   },
+   {
+    "t": "Topi itu datang lima menit duluan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_4d4550"
+   },
+   {
+    "t": "Kumis begini cocok jadi ketua RT",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_99bb07"
+   },
+   {
+    "t": "Pak, ojolnya sudah di depan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_893bdb"
+   },
+   {
+    "t": "Monokel on. Sekarang ngomong yang mewah",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_b145ac"
+   },
+   {
+    "t": "Gaya ini siap foto bareng pengantin",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_dress_id_f8898e"
+   }
+  ],
+  "react.makeup": [
+   {
+    "t": "Siap jadi sampul majalah (atau ke pasar)",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_62a28b"
+   },
+   {
+    "t": "Silaunya sampai ke rumah tetangga",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_a3a58a"
+   },
+   {
+    "t": "Perona pipi lagi lembur hari ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_6a59ed"
+   },
+   {
+    "t": "Siap kondangan. Yang mana? Bebas",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_c84501"
+   },
+   {
+    "t": "Dandan segini cuma buat selfie?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_e83629"
+   },
+   {
+    "t": "Ring light pun iri",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_daa6b6"
+   },
+   {
+    "t": "Full glam, celana tidur. Salut",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_01295e"
+   },
+   {
+    "t": "Cermin minta tanda tanganmu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_e9fb88"
+   },
+   {
+    "t": "Siap arisan, padahal hari Selasa",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_0e203f"
+   },
+   {
+    "t": "Highlighter kelihatan dari luar angkasa",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_makeup_id_067b98"
+   }
+  ],
+  "react.trippy": [
+   {
+    "t": "Fisika lagi tidur siang?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_eeb00c"
+   },
+   {
+    "t": "Bersin versi gerak lambat",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_972bb8"
+   },
+   {
+    "t": "Muka naik bus malam lewat tikungan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_e4842f"
+   },
+   {
+    "t": "Gravitasi lagi izin sakit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_3e6522"
+   },
+   {
+    "t": "Ini muka habis 5 gelas kopi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_3b2f0d"
+   },
+   {
+    "t": "Kipas angin pun ikut bingung",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_a3615c"
+   },
+   {
+    "t": "Mukamu baru naik roller coaster",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_e546b1"
+   },
+   {
+    "t": "Tunggu, kamarnya masih muter",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_682b0e"
+   },
+   {
+    "t": "Muka orang yang berdiri terlalu cepat",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_2cf960"
+   },
+   {
+    "t": "Hidungmu barusan jalan-jalan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "react_trippy_id_4783f1"
+   }
+  ],
+  "caught": [
+   {
+    "t": "Momen lucumu jadi GIF. Simpan?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_73b118"
+   },
+   {
+    "t": "Tawa aslimu, sekarang jadi GIF",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_3b8690"
+   },
+   {
+    "t": "Lebih bagus dari 40 kali selfie",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_d4cb8f"
+   },
+   {
+    "t": "Tanpa pose, malah paling lucu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_107840"
+   },
+   {
+    "t": "Ini mengalahkan foto keluarga resmi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_b284ce"
+   },
+   {
+    "t": "Kedipan tadi jadi GIF terbaik",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_c3e159"
+   },
+   {
+    "t": "Tawa asli, nol akting",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_ba719c"
+   },
+   {
+    "t": "Ini muka yang Emak paling suka",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_e2b77d"
+   },
+   {
+    "t": "Nggak direncanakan, tapi juara",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_cf1761"
+   },
+   {
+    "t": "Ekspresi sedetik, sekarang bisa diulang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "caught_id_444c33"
+   }
+  ],
+  "share.classic": [
+   {
+    "t": "Terlalu lucu buat disimpan sendiri",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_59d95f"
+   },
+   {
+    "t": "Muka konyol lebih seru dari 'halo'",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_932684"
+   },
+   {
+    "t": "Kirim sebelum Om forward duluan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_2c4803"
+   },
+   {
+    "t": "Baterai 1%, tapi prioritas jelas",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_0c4afd"
+   },
+   {
+    "t": "Bukan buat foto KTP. Bagikan saja",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_aea45e"
+   },
+   {
+    "t": "Lebih bagus dari kiriman bunga pagi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_18db81"
+   },
+   {
+    "t": "Kirim, lalu bisukan grupnya 😂",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_8313b2"
+   },
+   {
+    "t": "Emak pun nggak akan suruh hapus",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_ec59ba"
+   },
+   {
+    "t": "Kirim sebelum mati lampu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_d8b618"
+   },
+   {
+    "t": "Kirim sebelum adikmu jadikan foto profil",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_classic_id_64ffdb"
+   }
+  ],
+  "share.onetap": [
+   {
+    "t": "Satu tap, satu grup ngakak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_55e899"
+   },
+   {
+    "t": "Lebih seru dari ucapan pagi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_72c81d"
+   },
+   {
+    "t": "Tap sekali. Salahkan kamera",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_7053dc"
+   },
+   {
+    "t": "Satu tap, tanpa ceramah",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_83fc2c"
+   },
+   {
+    "t": "Emak pasti tanya: sudah makan?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_7d3ad3"
+   },
+   {
+    "t": "Bapak pasti zoom-in",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_5faabb"
+   },
+   {
+    "t": "Siap-siap voice note Emak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_7c6c82"
+   },
+   {
+    "t": "Om pasti balas 'mantap'",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_856605"
+   },
+   {
+    "t": "Tante pasti kirim stiker",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_c9de70"
+   },
+   {
+    "t": "Nenek akan zoom dua kali",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_onetap_id_099ec0"
+   }
+  ],
+  "share.reward": [
+   {
+    "t": "Bagikan sekali, semua efek PRO {m} menit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_da3aab"
+   },
+   {
+    "t": "1 kali bagikan = {m} menit PRO gratis 🎁",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_d7e0e8"
+   },
+   {
+    "t": "Bayar pakai tawa: 1 share = {m} menit PRO",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_aca25b"
+   },
+   {
+    "t": "Lebih murah dari cabai: {m} menit PRO",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_45ac28"
+   },
+   {
+    "t": "Tanpa tawar-menawar: {m} menit PRO",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_f631e9"
+   },
+   {
+    "t": "Tanpa kode promo. Bagikan, PRO {m} menit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_df5193"
+   },
+   {
+    "t": "PRO gratis {m} menit. Tanpa isi formulir",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_2c1de3"
+   },
+   {
+    "t": "Bagikan 1 muka, pinjam PRO {m} menit",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_5753df"
+   },
+   {
+    "t": "{m} menit PRO. Harganya: satu tawa sepupu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_850bde"
+   },
+   {
+    "t": "Satu kirim, {m} menit PRO. Untung banget",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_reward_id_86b123"
+   }
+  ],
+  "share.motd": [
+   {
+    "t": "Laporan muka hari ini:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_9b16ad"
+   },
+   {
+    "t": "Berita keluarga terkini:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_882541"
+   },
+   {
+    "t": "Otakku seharian:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_890c05"
+   },
+   {
+    "t": "Saat tamu bilang 'sebentar':",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_ddeb40"
+   },
+   {
+    "t": "Sebelum dan sesudah ngopi:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_70f596"
+   },
+   {
+    "t": "Bukti untuk sidang keluarga:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_1aefec"
+   },
+   {
+    "t": "Aku saat telepon lama:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_617da5"
+   },
+   {
+    "t": "4 tahap bangun tidur:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_fba9eb"
+   },
+   {
+    "t": "Muka-muka di depan kulkas:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_123a11"
+   },
+   {
+    "t": "Bukti hariku normal:",
+    "h": false,
+    "scope": "indonesia",
+    "id": "share_motd_id_b0d26b"
+   }
+  ],
+  "notif.moment": [
+   {
+    "t": "Momen lucumu siap dilihat",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_2ae0e1"
+   },
+   {
+    "t": "Tap untuk lihat muka terlucumu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_05c5da"
+   },
+   {
+    "t": "Awas, klip ini bikin ngakak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_eab3d7"
+   },
+   {
+    "t": "Tunggu sampai Bapak lihat ini!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_bebcf2"
+   },
+   {
+    "t": "GIF lucumu sudah jadi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_eb5b9a"
+   },
+   {
+    "t": "Satu momen, lebih seru dari 40 selfie",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_c065c8"
+   },
+   {
+    "t": "Muka terbaikmu hari ini ada di sini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_6ee7e7"
+   },
+   {
+    "t": "Ini mengalahkan foto KTP-mu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_0a589f"
+   },
+   {
+    "t": "Siap: bukti kamu paling lucu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_3a11db"
+   },
+   {
+    "t": "Jangan buka sambil minum teh",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_moment_id_0491e1"
+   }
+  ],
+  "notif.quest": [
+   {
+    "t": "Hampir selesai! Tinggal 1 foto",
+    "task": "any",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_5011fa"
+   },
+   {
+    "t": "{k} efek lagi. Makan malam bisa nunggu",
+    "task": "effects",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_c79047"
+   },
+   {
+    "t": "Selesaikan misi share sebelum ngopi",
+    "task": "share",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_21390c"
+   },
+   {
+    "t": "Coba 3 efek, misi beres",
+    "task": "effects",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_35d23c"
+   },
+   {
+    "t": "1 GIF lagi. Lebih cepat dari masak air",
+    "task": "gif",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_d71eb7"
+   },
+   {
+    "t": "1 share lagi. Bangunkan grup keluarga",
+    "task": "share",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_d051f6"
+   },
+   {
+    "t": "{k} efek lagi. Pilih yang paling aneh",
+    "task": "effects",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_01a54a"
+   },
+   {
+    "t": "Bikin 1 GIF, misi selesai",
+    "task": "gif",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_7e5eb8"
+   },
+   {
+    "t": "Share 1, misi beres, kopi aman",
+    "task": "share",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_bde6f6"
+   },
+   {
+    "t": "Misi hampir selesai. Satu foto lagi?",
+    "task": "any",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_quest_id_7f0dfa"
+   }
+  ],
+  "notif.streak": [
+   {
+    "t": "Satu foto konyol selamatkan streak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_e57b7d"
+   },
+   {
+    "t": "Streak-mu minta muka lucu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_ae94b6"
+   },
+   {
+    "t": "Cukup 5 detik, streak aman!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_cf6ba5"
+   },
+   {
+    "t": "Streak-mu tergantung satu tawa",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_08cfa8"
+   },
+   {
+    "t": "Foto dulu, baru tidur. Streak aman",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_f7fa4e"
+   },
+   {
+    "t": "Streak-mu belum sarapan. Kasih makan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_efe9fe"
+   },
+   {
+    "t": "Jangan biarkan hari ini membosankan",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_d325b2"
+   },
+   {
+    "t": "Ngeteh sambil selamatkan streak",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_42ec37"
+   },
+   {
+    "t": "Alarm streak: bikin muka makan pare",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_fa2eee"
+   },
+   {
+    "t": "Streak-mu nunggu. Bawa muka lucu",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_streak_id_9f0fe1"
+   }
+  ],
+  "notif.comeback": [
+   {
+    "t": "Kamera kangen senyum lebarmu 😄",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_8f2f34"
+   },
+   {
+    "t": "Ke mana aja? Keseruan terlewat!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_ea9463"
+   },
+   {
+    "t": "Grup keluarga butuh meme baru",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_4e092c"
+   },
+   {
+    "t": "Grup keluarga sepi banget hari ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_1e120d"
+   },
+   {
+    "t": "Pengguna paling lucu menghilang",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_3ae2b7"
+   },
+   {
+    "t": "Bunga selamat pagi menang lagi",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_792d96"
+   },
+   {
+    "t": "Bosan forward? Bikin sendiri",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_f54c4b"
+   },
+   {
+    "t": "Satu foto lucu, mood langsung naik",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_2db2b8"
+   },
+   {
+    "t": "Selamatkan grup keluarga dari forward",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_f89d68"
+   },
+   {
+    "t": "Tiga hari tanpa muka konyol. Yuk?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "notif_comeback_id_de0df9"
+   }
+  ],
+  "fest.christmas": [
+   {
+    "t": "Ho ho ho, fotonya mantap!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_7dc13d"
+   },
+   {
+    "t": "Natal dan sedikit konyol",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_c8cd9d"
+   },
+   {
+    "t": "Kue + kekacauan = Natal",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_ab5900"
+   },
+   {
+    "t": "Santa, aku lumayan baik kok",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_4bec03"
+   },
+   {
+    "t": "Hadiahmu: muka ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_428ec4"
+   },
+   {
+    "t": "Jenggot Santa, daguku",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_b1ed47"
+   },
+   {
+    "t": "Pohon Natal lebih rapi dariku",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_a6855a"
+   },
+   {
+    "t": "Kastengel habis, Santa curiga",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_56e8d4"
+   },
+   {
+    "t": "Ho ho ho, kuenya di mana?",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_aca208"
+   },
+   {
+    "t": "Rambut penuh hiasan pohon",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_christmas_id_4c295f"
+   }
+  ],
+  "fest.newyear": [
+   {
+    "t": "Tahun baru, muka konyol sama 🎉",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_95a8f4"
+   },
+   {
+    "t": "Resolusi: ketawa lebih keras",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_4d2256"
+   },
+   {
+    "t": "Tahun baru, pose baru!",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_5cec75"
+   },
+   {
+    "t": "Begadang jam 12 demi muka ini",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_b438cd"
+   },
+   {
+    "t": "Tahun ganti, kopi tetap sama",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_4f81e0"
+   },
+   {
+    "t": "Olahraga mulai Januari. Pasti",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_694192"
+   },
+   {
+    "t": "Melek sampai 12, tidur 12.01",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_03728f"
+   },
+   {
+    "t": "Kembang api, muka kaget",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_ae9c92"
+   },
+   {
+    "t": "Hitung mundur: 3, 2, kedip",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_25a903"
+   },
+   {
+    "t": "Pelukan jam 12, foto blur",
+    "h": false,
+    "scope": "indonesia",
+    "id": "fest_newyear_id_00eeea"
+   }
+  ]
+ },
+ "ui": {
+  "busyT": "Lagi bikin GIF-mu…",
+  "hint": "Tunjukkan mukamu!",
+  "proTop": "👑 PRO",
+  "statT": "Memulai",
+  "camBack": "📷 Kamera",
+  "chgPhoto": "🔄 Ganti",
+  "dealPillT": "Promo",
+  "proOnT": "PRO",
+  "pro": "👑 PRO · ketuk tengah untuk membuka",
+  "adj": "✨ Rapikan",
+  "holdStill": "🧍 Diam sebentar biar latar tajam",
+  "fname": "Normal",
+  "mlabel": "Ketuk tengah untuk memotret",
+  "spAdd": "Ketuk foto untuk memilih",
+  "eRwNo": "Nanti",
+  "eRwGo": "🎁 Pilih efekku",
+  "eStNo": "Nanti",
+  "eStBooth": "atau bikin 3 di photo booth 📸",
+  "eCKeep": "💾 Simpan",
+  "eRlMake": "🎞️ Bikin reel-ku",
+  "eRlBye": "Sampai jumpa 👋",
+  "eRAgain": "🔁 Lagi",
+  "eRDone": "Selesai",
+  "eFtNo": "Nanti saja",
+  "eFtGo": "📤 Bagikan, buka kunci",
+  "eGKeep": "✅ Simpan",
+  "eGMore": "🔄 Coba yang lain",
+  "npYes": "🔔 Ya, ingatkan aku",
+  "npNo": "Nanti saja",
+  "gifCoach": "🎞️ Coba mode GIF! Bikin mukamu bergerak",
+  "mhint": "Buka mulut lebar-lebar! 😮",
+  "stL": "Sebelum",
+  "camWhy": "70+ muka lucu, tampilan glam, dan GIF",
+  "goBtn": "📸 Nyalakan kamera",
+  "status": "Fotomu tetap di HP-mu",
+  "sampleBtn": "Coba muka contoh",
+  "photoBtn": "Pakai foto",
+  "legalOk": "OK",
+  "obGo": "Ayo mulai konyol!",
+  "dgSkip": "Lewati tutorial ›",
+  "popGo": "🫧 Pecah Gelembung",
+  "chTip": "Pecahkan gelembung sebanyak mungkin!",
+  "chE1": "Kamu memecahkan",
+  "chE3": "gelembung dalam 10 detik!",
+  "chShare": "📤 Bagikan skorku",
+  "chAgain": "🔁 Main lagi",
+  "chVid": "🎬 Simpan video",
+  "chDone": "Selesai",
+  "profBack": "‹ Kamera",
+  "pName": "Tamu",
+  "pSub": "Belum masuk. Semua fitur jalan tanpa akun.",
+  "pSign": "Masuk dengan Google",
+  "pPremT": "👑 Goofy Cam Premium",
+  "pPremS": "Semua efek PRO, tanpa iklan, opsi tanpa watermark. Sekali beli.",
+  "pBuy": "Buka kunci",
+  "pRestore": "Pulihkan pembelian",
+  "pRate": "⭐ Beri nilai Goofy Cam",
+  "pShareApp": "📤 Bagikan Goofy Cam",
+  "sAdPriv": "Pilihan privasi iklan",
+  "sugPolish": "✨ Percantik",
+  "sugSend": "Kirim",
+  "remRow": "🔔 Pengingat seru",
+  "pHelp": "Hubungi dukungan",
+  "pDel": "Hapus semua dataku",
+  "legBack": "‹ Kembali",
+  "legT": "Privasi",
+  "bpT": "Kecantikan",
+  "bpX": "Selesai",
+  "shareTitle": "Bagikan kreasi konyolmu",
+  "shareX": "Batal",
+  "revBack": "✕ Ulangi",
+  "tdEdit": "✏️ Edit",
+  "edReset": "↺ Reset",
+  "edDone": "✓ Selesai",
+  "gifPlay": "▶ Putar GIF-ku",
+  "edHold": "Tahan untuk membandingkan 👆",
+  "brFix": "✏️ Perbaiki potongan",
+  "brDone": "Selesai",
+  "edBusyT": "Mencarimu…",
+  "edOpen": "✨ Edit",
+  "mkGif": "🎞️ Jadikan GIF",
+  "guBtn": "✨ Bikin konyol",
+  "prBtn": "💄 Bikin cantik",
+  "tdGif": "🎞️ Jadikan GIF",
+  "revSaveT": "Simpan",
+  "gamesBack": "‹ Kamera",
+  "galBack": "‹ Kamera",
+  "vBack": "‹ Kembali",
+  "vTitle": "Foto",
+  "eExStay": "😄 Tetap di sini",
+  "eExGo": "Keluar",
+  "eShrGo": "📤 Bagikan",
+  "eGameGo": "▶ Main sekarang",
+  "eGameNo": "Mungkin nanti"
+ },
+ "v": "id1-2026-12-20",
+ "note": "Indonesia pack, staged. The app reads it once 3.36 picks the language by country."
+}
