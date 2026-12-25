@@ -1,8 +1,41 @@
 {
  "v": 1,
- "updated": "2026-12-25T00:04+05:30",
+ "updated": "2026-12-26T00:10+05:30",
  "off": [],
  "drops": [
+  {
+   "id": "sh-1226-mistletoe",
+   "from": "2026-12-26T00:00:00+05:30",
+   "to": "2026-12-26T23:59:59+05:30",
+   "layout": "show",
+   "show": "species",
+   "cat": "science",
+   "n": "Record DNA",
+   "i": "🌿",
+   "ti": "30x more DNA than you",
+   "sub": "Mistletoe has the biggest genome ever decoded: 94 billion letters, about 30 times more than yours.",
+   "c": [
+    "#12301f",
+    "#e8d9a0"
+   ],
+   "tx": {
+    "e": [
+     "Rare species. Comes out only for snacks.",
+     "Short DNA. Very long lunch break.",
+     "Beaten by a plant. Taking it well."
+    ],
+    "h": [
+     "DNA chhota hai, bhookh badi hai",
+     "Paudhe se haar gaya, ab nashta karunga"
+    ],
+    "d": [
+     "डीएनए छोटा है, भूख बड़ी है।",
+     "पौधे से हार गया, अब नाश्ता करूँगा।"
+    ]
+   },
+   "heat": 89,
+   "tag": "science"
+  },
   {
    "id": "ind-series-won",
    "from": "2026-12-25T00:00+05:30",
@@ -112,7 +145,7 @@
     ]
    },
    "heat": 80,
-   "tag": "memes"
+   "tag": "fun"
   },
   {
    "id": "office-holiday-mode",
@@ -161,7 +194,7 @@
     ]
    },
    "heat": 85,
-   "tag": "memes",
+   "tag": "newyear",
    "gold": true
   },
   {
@@ -191,35 +224,6 @@
    "gold": true
   },
   {
-   "id": "blitz-brain",
-   "from": "2026-12-30T00:00+05:30",
-   "to": "2026-12-30T23:59+05:30",
-   "layout": "big",
-   "n": "Blitz Brain",
-   "i": "⏱️",
-   "sub": "World Rapid and Blitz · Final day",
-   "ti": "JALDI SOCH",
-   "c": [
-    "#3a0ca3",
-    "#ffd166"
-   ],
-   "tx": {
-    "e": [
-     "Quick thinking. Slow understanding.",
-     "The clock is winning. I am blinking."
-    ],
-    "h": [
-     "Jaldi socha, der se samjha",
-     "Ghadi jeet rahi hai, main dekh raha hoon"
-    ],
-    "d": [
-     "जल्दी सोचा, देर से समझा।"
-    ]
-   },
-   "heat": 69,
-   "tag": "sport"
-  },
-  {
    "id": "resolution-expired",
    "from": "2027-01-01T00:00+05:30",
    "to": "2027-01-01T23:59+05:30",
@@ -243,6 +247,36 @@
    "heat": 87,
    "tag": "memes",
    "gold": true
+  },
+  {
+   "id": "hacker-mode-on",
+   "from": "2026-12-27T00:00:00+05:30",
+   "to": "2026-12-27T23:59:59+05:30",
+   "layout": "big",
+   "n": "Hacker Mode On",
+   "i": "💻",
+   "sub": "The big hacker meet-up opens in Hamburg",
+   "ti": "HACKER MODE",
+   "c": [
+    "#07150d",
+    "#4dff9a"
+   ],
+   "tx": {
+    "e": [
+     "Typing very fast. Nothing is happening.",
+     "I have hacked the snack cupboard."
+    ],
+    "h": [
+     "Typing tez hai, kaam zero hai",
+     "Maine fridge hack kar liya"
+    ],
+    "d": [
+     "टाइपिंग तेज़ है, काम ज़ीरो है।",
+     "मैंने फ्रिज हैक कर लिया।"
+    ]
+   },
+   "heat": 79,
+   "tag": "hacking"
   }
  ],
  "news": [
@@ -338,41 +372,81 @@
    "card": "dp_xmas-face"
   },
   {
-   "id": "n26-mcg-test",
+   "id": "n26-genome",
    "from": "2026-12-26T00:00+05:30",
    "to": "2026-12-26T23:59+05:30",
-   "sec": "cricket",
-   "i": "🏏",
-   "h": "The Boxing Day Test begins in Melbourne",
-   "t": "Australia play New Zealand at the MCG, the third Test of their series.",
+   "sec": "know",
+   "i": "🌿",
+   "h": "A plant just won a DNA world record",
+   "t": "Mistletoe has the largest genome ever decoded, about 30 times bigger than a human one.",
    "me": [
-    "Fan wakes at dawn, sleeps by first drinks"
+    "Local face demands DNA recount",
+    "Human loses to plant, asks for snacks"
+   ],
+   "card": "dp_sh-1226-mistletoe"
+  },
+  {
+   "id": "n26-wa-snow",
+   "from": "2026-12-26T00:00+05:30",
+   "to": "2026-12-26T23:59+05:30",
+   "sec": "whatsapp",
+   "i": "❄️",
+   "h": "Send a snowflake, watch the chat snow",
+   "t": "On some Android phones, the snowflake emoji now makes snow fall across the whole screen.",
+   "me": [
+    "Weather report: heavy snow in family group"
    ],
    "card": ""
   },
   {
-   "id": "n26-hull-liv",
+   "id": "n26-king-wknd",
    "from": "2026-12-26T00:00+05:30",
    "to": "2026-12-26T23:59+05:30",
-   "sec": "football",
-   "i": "⚽",
-   "h": "Hull v Liverpool is tonight at 11 PM",
-   "t": "It is one of seven league games today. The first, Aston Villa v Leeds, starts at 6 PM.",
+   "sec": "movies",
+   "i": "🍿",
+   "h": "King plays its first Saturday",
+   "t": "The film opened on Thursday. Weekend shows fill faster, so book before you leave home.",
    "me": [
-    "Neighbours hear GOAL, check on local fan"
+    "Popcorn finished before the film began"
    ],
-   "card": "dp_hul-liv"
+   "card": "dp_hero-entry"
   },
   {
-   "id": "n26-new-city",
+   "id": "n26-recaps",
    "from": "2026-12-26T00:00+05:30",
    "to": "2026-12-26T23:59+05:30",
-   "sec": "football",
-   "i": "🌙",
-   "h": "Newcastle v Man City starts at 1:30 AM",
-   "t": "Set an alarm if you want the last game of the night. It kicks off at 1:30 AM on Sunday.",
+   "sec": "memes",
+   "i": "📸",
+   "h": "Year-end photo recaps are all over Reels",
+   "t": "People are joining their 2026 moments into one post. Pick your five funniest photos first.",
    "me": [
-    "Local owl says just one more half"
+    "12 months reviewed, one face to blame"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n26-five-left",
+   "from": "2026-12-26T00:00+05:30",
+   "to": "2026-12-26T23:59+05:30",
+   "sec": "world",
+   "i": "📅",
+   "h": "Five days of 2026 left after today",
+   "t": "The year ends on Thursday, and 2027 starts on a Friday.",
+   "me": [
+    "Year almost over, to-do list still at one"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n26-wa-schedule",
+   "from": "2026-12-26T00:00+05:30",
+   "to": "2026-12-26T23:59+05:30",
+   "sec": "whatsapp",
+   "i": "⏰",
+   "h": "WhatsApp is adding scheduled messages",
+   "t": "Some Android phones now let you write a message and pick when it goes. You can edit it too.",
+   "me": [
+    "Birthday wish sent on time, family in shock"
    ],
    "card": ""
   },
@@ -390,80 +464,29 @@
    "card": "dp_checkmate-face"
   },
   {
-   "id": "n26-king-wknd",
-   "from": "2026-12-26T00:00+05:30",
-   "to": "2026-12-26T23:59+05:30",
+   "id": "n27-hackers",
+   "from": "2026-12-27T00:00+05:30",
+   "to": "2026-12-27T23:59+05:30",
+   "sec": "know",
+   "i": "💻",
+   "h": "Hackers meet for the 40th time today",
+   "t": "The Chaos Communication Congress opens in Hamburg. Volunteers run the whole four-day event.",
+   "me": [
+    "Genius cracks code, forgets own PIN",
+    "Fridge hacked, leftovers missing"
+   ],
+   "card": "dp_hacker-mode-on"
+  },
+  {
+   "id": "n27-monsters",
+   "from": "2026-12-27T00:00+05:30",
+   "to": "2026-12-27T23:59+05:30",
    "sec": "movies",
-   "i": "🍿",
-   "h": "King plays its first Saturday",
-   "t": "The film opened on Thursday. Weekend shows fill faster, so book before you leave home.",
+   "i": "🧛",
+   "h": "Old monster films are about to go free",
+   "t": "The 1931 films Dracula and Frankenstein enter the US public domain on 1 January.",
    "me": [
-    "Popcorn finished before the film began"
-   ],
-   "card": "dp_hero-entry"
-  },
-  {
-   "id": "n26-wa-schedule",
-   "from": "2026-12-26T00:00+05:30",
-   "to": "2026-12-26T23:59+05:30",
-   "sec": "whatsapp",
-   "i": "⏰",
-   "h": "WhatsApp is adding scheduled messages",
-   "t": "Some Android phones now let you write a message and pick when it goes. You can edit it too.",
-   "me": [
-    "Birthday wish sent on time, family in shock"
-   ],
-   "card": ""
-  },
-  {
-   "id": "n26-recaps",
-   "from": "2026-12-26T00:00+05:30",
-   "to": "2026-12-26T23:59+05:30",
-   "sec": "memes",
-   "i": "📸",
-   "h": "Year-end photo recaps are all over Reels",
-   "t": "People are joining their 2026 moments into one post. Pick your five funniest photos first.",
-   "me": [
-    "12 months reviewed, one face to blame"
-   ],
-   "card": ""
-  },
-  {
-   "id": "n27-pune-t20",
-   "from": "2026-12-27T00:00+05:30",
-   "to": "2026-12-27T23:59+05:30",
-   "sec": "cricket",
-   "i": "🏏",
-   "h": "Last T20I of the series is in Pune today",
-   "t": "India lead Sri Lanka 2-0 and play for a clean sweep.",
-   "me": [
-    "Remote control now under strict security"
-   ],
-   "card": "dp_ind-sl-t20-3"
-  },
-  {
-   "id": "n27-mun-nfo",
-   "from": "2026-12-27T00:00+05:30",
-   "to": "2026-12-27T23:59+05:30",
-   "sec": "football",
-   "i": "⚽",
-   "h": "Man United v Forest is at 10 PM",
-   "t": "Coventry v Chelsea comes first at 7:30 PM. Palace v Arsenal starts at 12:30 AM.",
-   "me": [
-    "Fan plans early night, plan fails by 10 PM"
-   ],
-   "card": "dp_mun-nfo"
-  },
-  {
-   "id": "n27-chess",
-   "from": "2026-12-27T00:00+05:30",
-   "to": "2026-12-27T23:59+05:30",
-   "sec": "sport",
-   "i": "♟️",
-   "h": "Day two of the chess worlds in Istanbul",
-   "t": "The World Rapid and Blitz event runs until 30 December, with several Indian stars playing.",
-   "me": [
-    "Local genius loses to younger cousin"
+    "Scary face spotted before morning tea"
    ],
    "card": ""
   },
@@ -507,41 +530,68 @@
    "card": ""
   },
   {
-   "id": "n28-zim-next",
-   "from": "2026-12-28T00:00+05:30",
-   "to": "2026-12-28T23:59+05:30",
+   "id": "n27-lungfish",
+   "from": "2026-12-27T00:00+05:30",
+   "to": "2026-12-27T23:59+05:30",
+   "sec": "know",
+   "i": "🐟",
+   "h": "The fish that lost its record to a plant",
+   "t": "The South American lungfish had the largest decoded genome until mistletoe beat it.",
+   "me": [
+    "Runner-up says second place is comfy"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n27-pune-t20",
+   "from": "2026-12-27T00:00+05:30",
+   "to": "2026-12-27T23:59+05:30",
    "sec": "cricket",
    "i": "🏏",
-   "h": "Zimbabwe ODIs are next for India",
-   "t": "Three one-day matches against Zimbabwe are lined up for January.",
+   "h": "Last T20I of the series is in Pune today",
+   "t": "India lead Sri Lanka 2-0 and play for a clean sweep.",
    "me": [
-    "Fan has no match today, stares at wall"
+    "Remote control now under strict security"
    ],
    "card": ""
   },
   {
-   "id": "n28-ars-late",
+   "id": "n28-nye-plans",
    "from": "2026-12-28T00:00+05:30",
    "to": "2026-12-28T23:59+05:30",
-   "sec": "football",
-   "i": "🥱",
-   "h": "Up late for Palace v Arsenal?",
-   "t": "It kicked off at 12:30 AM our time. The next Premier League round starts on Tuesday.",
+   "sec": "world",
+   "i": "🏖️",
+   "h": "New Year's Eve is on Thursday",
+   "t": "Three days to fix a plan. The group chat may need all three.",
    "me": [
-    "Sleepy fan says good morning at lunch"
+    "Group plan reaches 214 messages, no plan"
+   ],
+   "card": "dp_nye-plan-reality"
+  },
+  {
+   "id": "n28-ces",
+   "from": "2026-12-28T00:00+05:30",
+   "to": "2026-12-28T23:59+05:30",
+   "sec": "know",
+   "i": "🤖",
+   "h": "The big gadget show opens on 6 January",
+   "t": "CES 2027 runs in Las Vegas until 9 January. Robots are high on the preview lists.",
+   "me": [
+    "Human robot runs only on tea",
+    "Gadget fan has nine chargers, none work"
    ],
    "card": ""
   },
   {
-   "id": "n28-chess",
+   "id": "n28-songs",
    "from": "2026-12-28T00:00+05:30",
    "to": "2026-12-28T23:59+05:30",
-   "sec": "sport",
-   "i": "♟️",
-   "h": "Chess worlds go on in Istanbul",
-   "t": "The World Rapid and Blitz event has two more days after today. It ends on Wednesday.",
+   "sec": "music",
+   "i": "🎷",
+   "h": "Two 1931 songs are about to go free",
+   "t": "As Time Goes By and Minnie the Moocher enter the US public domain on 1 January.",
    "me": [
-    "Player takes ten minutes to pick a snack"
+    "Bathroom singer announces world tour"
    ],
    "card": ""
   },
@@ -572,17 +622,122 @@
    "card": ""
   },
   {
-   "id": "n28-nye-plans",
+   "id": "n28-sleepy-comet",
    "from": "2026-12-28T00:00+05:30",
    "to": "2026-12-28T23:59+05:30",
-   "sec": "world",
-   "i": "🏖️",
-   "h": "New Year's Eve is on Thursday",
-   "t": "Three days to fix a plan. The group chat may need all three.",
+   "sec": "know",
+   "i": "☄️",
+   "h": "A sleeping comet sends shooting stars",
+   "t": "January brings the Quadrantids. Their dust comes from an object thought to be an old comet.",
    "me": [
-    "Group plan reaches 214 messages, no plan"
+    "Sleeping star found on sofa"
    ],
-   "card": "dp_nye-plan-reality"
+   "card": ""
+  },
+  {
+   "id": "n28-chess",
+   "from": "2026-12-28T00:00+05:30",
+   "to": "2026-12-28T23:59+05:30",
+   "sec": "sport",
+   "i": "♟️",
+   "h": "Chess worlds go on in Istanbul",
+   "t": "The World Rapid and Blitz event has two more days after today. It ends on Wednesday.",
+   "me": [
+    "Player takes ten minutes to pick a snack"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n29-first-ny",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "travel",
+   "i": "🏝️",
+   "h": "2027 begins at 3:30 PM on Thursday",
+   "t": "That is India time, when midnight strikes on Kiritimati, a Pacific island far ahead of us.",
+   "me": [
+    "Traveller reaches 2027 early, forgets bag",
+    "Party starts at 3:30, nap starts at 4"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n29-cookbook",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "food",
+   "i": "🍲",
+   "h": "A famous 1931 cookbook is going free",
+   "t": "The first edition of The Joy of Cooking enters the US public domain on Friday.",
+   "me": [
+    "Chef follows recipe, invents new problem"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n29-city-lights",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "movies",
+   "i": "🎞️",
+   "h": "A Chaplin classic turns free on Friday",
+   "t": "City Lights, from 1931, joins the US public domain on 1 January.",
+   "me": [
+    "Star of silent film will not stop talking"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n29-dump",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "memes",
+   "i": "📸",
+   "h": "Your 2026 photo dump is due",
+   "t": "Two days of the year remain after today. Pick the one photo that explains it all.",
+   "me": [
+    "One face, twelve months, zero explanations"
+   ],
+   "card": "dp_photo-dump-26"
+  },
+  {
+   "id": "n29-wa-email",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "whatsapp",
+   "i": "📧",
+   "h": "WhatsApp may email you what you missed",
+   "t": "A new summary lists unread messages, missed calls and new groups. It is reaching some phones.",
+   "me": [
+    "Person now ignores messages in two apps"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n29-meteors",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "know",
+   "i": "🌠",
+   "h": "Shooting stars are due next week",
+   "t": "The Quadrantids peak on 4 January at about 9 AM India time, so look up before dawn that day.",
+   "me": [
+    "Wish made on star, star asks for details"
+   ],
+   "card": ""
+  },
+  {
+   "id": "n29-friday",
+   "from": "2026-12-29T00:00+05:30",
+   "to": "2026-12-29T23:59+05:30",
+   "sec": "world",
+   "i": "🎉",
+   "h": "The new year starts with a Friday",
+   "t": "1 January leads straight into a weekend. Rest is a valid plan.",
+   "me": [
+    "Resolution postponed to Monday, as expected"
+   ],
+   "card": ""
   }
  ]
 }
